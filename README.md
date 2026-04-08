@@ -1,1 +1,1 @@
-# sistema-gest-o-financeira
+# Sistema de Gestão Financeira
